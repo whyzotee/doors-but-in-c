@@ -30,7 +30,7 @@ int main(void)
     int currentRoom = 0;
 
     Vector2 monsterPos = {100, 100};
-    float monsterSpeed = 120.0f;
+    float monsterSpeed = 150.0f;
     float monsterSize = 40;
     bool monsterActive = false;
 
